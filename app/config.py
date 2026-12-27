@@ -27,3 +27,4 @@ ALLOWED_EXTENSIONS = {
     ".tiff", ".tif", ".xlsx", ".xls", ".csv"
 }
 
+
